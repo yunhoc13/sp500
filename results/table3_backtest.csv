@@ -1,0 +1,7 @@
+Method,Test R²,Spread,t-stat,IC,Spread without 2020,Dev spread
+Cheap (no model),–,10.3%,0.75,0.026,-2.2%,-4.0%
+Sector-cheap (no model),–,8.7%,0.77,0.011,-0.7%,-2.0%
+Ridge,0.138,9.3%,0.78,0.026,+0.2%,-3.4%
+Random Forest,0.254,4.1%,0.57,0.010,-0.6%,-1.8%
+XGBoost,0.251,3.7%,0.53,0.012,-0.3%,-0.8%
+MLP,0.257,3.8%,0.55,0.009,+0.1%,-2.1%
