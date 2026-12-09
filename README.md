@@ -58,10 +58,20 @@ To rebuild the data, set `USER_AGENT` in `src/config.py` and run `01` to `05` in
 ## Use of AI tools
 
 Following the course policy, we disclose AI-generated code. The following files were
-written with help from Claude (Anthropic): the data pipeline (`config.py`, `tags.py`,
-`01`-`06`), the backtests (`10_backtest.py`, `14_backtest_variants.py`), the smoothed-target experiment (`15_smoothed_target.py`) and the MLP (`mlp.py`, `11_mlp.py`). The team chose the
-research design, checked every step against the raw data (e.g. share counts, stock
-splits, P/E consistency) and fixed the problems found. Claude generated the code in these files;
-we ran every script ourselves and checked its outputs. Data sources are listed above.
+written with help from Claude (Anthropic):
+
+- **Data pipeline:** `config.py`, `tags.py`, `01`–`06`
+- **Modeling:** shared code (`preprocess.py`, `splits.py`, `scoring.py`, `models.py`),
+  the linear and tree models (`07_linear_models.py`, `08_tree_models.py`), SHAP
+  (`09_shap.py`), the price-free feature, fit-vs-signal and feature-group experiments
+  (`12_price_free.py`, `13_fit_signal.py`, `17_feature_groups.py`) and the April 2026
+  demo (`16_demo_top20.py`)
+- **MLP:** `mlp.py`, `11_mlp.py`
+- **Backtests and analysis:** `10_backtest.py`, `14_backtest_variants.py`,
+  `15_smoothed_target.py`
+
+The team chose the research design and the experiments, checked every step against the
+raw data (e.g. share counts, stock splits, P/E consistency), reviewed the results and
+fixed the problems found. Data sources are listed above.
 
 Data is for academic use in this course project only.
