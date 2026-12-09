@@ -59,7 +59,7 @@ To rebuild the data, set `USER_AGENT` in `src/config.py` and run `01` to `05` in
 
 Following the course policy, we disclose AI-generated code. The following files were
 written with help from Claude (Anthropic): the data pipeline (`config.py`, `tags.py`,
-`01`-`06`), the backtests (`10_backtest.py`, `14_backtest_variants.py`), the smoothed-target experiment (`15_smoothed_target.py`), the paper figures (`18_paper_figures.py`) and the MLP (`mlp.py`, `11_mlp.py`). The team chose the
+`01`-`06`), the backtests (`10_backtest.py`, `14_backtest_variants.py`), the smoothed-target experiment (`15_smoothed_target.py`) and the MLP (`mlp.py`, `11_mlp.py`). The team chose the
 research design, checked every step against the raw data (e.g. share counts, stock
 splits, P/E consistency) and fixed the problems found. Data sources are listed above.
 
