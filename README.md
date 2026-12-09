@@ -72,6 +72,7 @@ written with help from Claude (Anthropic):
 
 The team chose the research design and the experiments, checked every step against the
 raw data (e.g. share counts, stock splits, P/E consistency), reviewed the results and
-fixed the problems found. Data sources are listed above.
+fixed the problems found. AI was used only for writing and debugging code; the analysis and conclusions are our own. 
+Data sources are listed above.
 
 Data is for academic use in this course project only.
