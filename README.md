@@ -12,7 +12,7 @@ whether undervalued stocks beat the S&P 500 (SPY) over the next 12 months.
   (test R² ≈ 0.25 vs 0.14 for Ridge), but their undervalued picks do worst
   (spread ≈ 4% per year vs 10% for simply buying the lowest multiples).
 - **Why:** the target is the market's own price, so an accurate model also learns the
-  market's mispricing as "fair". Removing volatility and beta brings the signal back.
+  market's mispricing as "fair". Removing volatility and beta brings the signal back, but mostly in 2020.
 - **Fragile result:** almost all of the outperformance comes from one year, 2020.
 
 ## Quick start
@@ -59,7 +59,7 @@ To rebuild the data, set `USER_AGENT` in `src/config.py` and run `01` to `05` in
 
 Following the course policy, we disclose AI-generated code. The following files were
 written with help from Claude (Anthropic): the data pipeline (`config.py`, `tags.py`,
-`01`-`06`), the backtests (`10_backtest.py`, `14_backtest_variants.py`), the smoothed-target experiment (`15_smoothed_target.py`) and the MLP (`mlp.py`, `11_mlp.py`). The team chose the
+`01`-`06`), the backtests (`10_backtest.py`, `14_backtest_variants.py`), the smoothed-target experiment (`15_smoothed_target.py`), the paper figures (`18_paper_figures.py`) and the MLP (`mlp.py`, `11_mlp.py`). The team chose the
 research design, checked every step against the raw data (e.g. share counts, stock
 splits, P/E consistency) and fixed the problems found. Data sources are listed above.
 
