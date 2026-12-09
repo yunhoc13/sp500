@@ -72,8 +72,8 @@ written with help from Claude (Anthropic):
 
 The team chose the research design and the experiments, checked every step against the
 raw data (e.g. share counts, stock splits, P/E consistency), reviewed the results and
-fixed the problems found. "The research questions and experimental plan come from our proposal, 
-and we made the final decisions on which analyses to run, how to interpret them and what to conclude."
+fixed the problems found. The research questions and experimental plan come from our proposal, 
+and we made the final decisions on which analyses to run, how to interpret them and what to conclude.
 Data sources are listed above.
 
 Data is for academic use in this course project only.
